@@ -1,5 +1,12 @@
 
-# Settings
+# Meeting Settings
+## Meeting Tool
+[Google Meeting](https://meet.google.com)
+
+## Documentation
+[Google Docs](https://docs.google.com/document/d/1UXybpHTWeqH4Npkvqg187Yt9bEoofkK9Pk6iyRu6pHI/edit)
+
+# Development Settings
 ## IDE
 IntelliJ
 
@@ -7,8 +14,6 @@ IntelliJ
 - SonarLint
 - PlantUML Integration
 
-# Meeting Tool
-[Google Meeting](https://meet.google.com)
 
 # Reference
 ### Coding Convention, Lint

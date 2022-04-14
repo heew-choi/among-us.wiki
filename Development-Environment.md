@@ -7,6 +7,8 @@ IntelliJ
 - SonarLint
 - PlantUML Integration
 
+# Meeting Tool
+[Google Meeting](https://meet.google.com)
 
 # Reference
 ### Coding Convention, Lint

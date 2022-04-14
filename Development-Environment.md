@@ -1,9 +1,9 @@
 
-# Setting
+# Settings
 ## IDE
 IntelliJ
 
-## IDE Plugin
+## IDE Plug-ins
 - SonarLint
 - PlantUML Integration
 

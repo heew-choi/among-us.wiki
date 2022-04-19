@@ -1,4 +1,3 @@
-
 # Meeting Settings
 ## Meeting Tool
 [Google Meeting](https://meet.google.com)
@@ -13,7 +12,7 @@ IntelliJ
 ## IDE Plug-ins
 - SonarLint
 - PlantUML Integration
-
+- PlantUML Parser
 
 # Reference
 ### Coding Convention, Lint

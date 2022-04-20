@@ -1,15 +1,9 @@
-# PR (Pull Request) 정책
-(미작성)
-
-
 # Commit 정책
 ## Commit message 구조
 Commit message는 아래와 같이 3개의 구역으로 구성
 > [Type] Subject
 >
 > Body (optional)
->
-> Footer (optional)
 
 
 ### Type
@@ -27,9 +21,6 @@ Commit message는 아래와 같이 3개의 구역으로 구성
 ### Body
 필요 시 Code 변경점에 대한 세부 내용과 의도 및 배경을 75자 내로 작성
 
-
-### Footer
-Issue tracker ID 명시가 필요한 경우 선택적으로 작성
 
 
 ### Commit message 예시

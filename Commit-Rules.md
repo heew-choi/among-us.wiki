@@ -8,10 +8,9 @@ Commit message는 아래와 같이 3개의 구역으로 구성
 
 ### Type
 커밋에 대한 의도를 전달하기 위해 아래 정의된 Type을 Subject 앞에 기입
-* Feature : 새로운 기능 개발
-* Fix : 버그 수정
+* Add / Feature : 새로운 기능 개발
+* Fix : 버그 및 코드 불합리 수정
 * Refactor : 기존 코드의 리팩토링
-* Test : Production code를 제외한 테스트 코드 추가 및 수정
 
 
 ### Subject

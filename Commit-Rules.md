@@ -1,6 +1,6 @@
 # Commit 정책
 ## Commit message 구조
-Commit message는 아래와 같이 3개의 구역으로 구성
+Commit message는 아래와 같이 2개의 구역으로 구성
 > [Type] Subject
 >
 > Body (optional)
